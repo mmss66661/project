@@ -1,0 +1,23 @@
+--cpu Cortex-M3
+"srg\startup_stm32f103xb.o"
+"srg\main.o"
+"srg\stm32f1xx_it.o"
+"srg\stm32f1xx_hal_msp.o"
+"srg\stm32f1xx_hal_gpio_ex.o"
+"srg\stm32f1xx_hal_tim.o"
+"srg\stm32f1xx_hal_tim_ex.o"
+"srg\stm32f1xx_hal.o"
+"srg\stm32f1xx_hal_rcc.o"
+"srg\stm32f1xx_hal_rcc_ex.o"
+"srg\stm32f1xx_hal_gpio.o"
+"srg\stm32f1xx_hal_dma.o"
+"srg\stm32f1xx_hal_cortex.o"
+"srg\stm32f1xx_hal_pwr.o"
+"srg\stm32f1xx_hal_flash.o"
+"srg\stm32f1xx_hal_flash_ex.o"
+"srg\stm32f1xx_hal_exti.o"
+"srg\system_stm32f1xx.o"
+--strict --scatter "srg\srg.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "srg.map" -o srg\srg.axf
